@@ -1,0 +1,20 @@
+{
+  "nav": {
+    "home": "Home",
+    "features": "Features",
+    "dashboard": "Dashboard",
+    "login": "Login"
+  },
+  "hero": {
+    "title1": "HACK",
+    "title2": "FINITY",
+    "subtitle": "Smart Allocation. Real-Time Booking. Zero Conflict.",
+    "cta": "Get Started"
+  },
+  "sidebar": {
+    "overview": "Overview",
+    "management": "Management",
+    "records": "Records",
+    "account": "Account"
+  }
+}

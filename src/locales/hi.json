@@ -1,0 +1,20 @@
+{
+  "nav": {
+    "home": "होम",
+    "features": "सुविधाएँ",
+    "dashboard": "डैशबोर्ड",
+    "login": "लॉग इन करें"
+  },
+  "hero": {
+    "title1": "HACK",
+    "title2": "FINITY",
+    "subtitle": "स्मार्ट आवंटन। रियल-टाइम बुकिंग। शून्य संघर्ष।",
+    "cta": "अभी शुरू करें"
+  },
+  "sidebar": {
+    "overview": "अवलोकन",
+    "management": "प्रबंधन",
+    "records": "रिकॉर्ड",
+    "account": "खाता"
+  }
+}
